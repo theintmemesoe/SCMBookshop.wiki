@@ -3,3 +3,6 @@ CheckValidationRegForm
 
 VerifyEmail
 ![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/gmailVerify.PNG)
+
+CreateUserInD
+![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/createUserInDB.PNG)
