@@ -9,3 +9,6 @@ AuthorListUpdatePage
 
 AthorListWithPagnitation
 ![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/authorListWithPagnitation.PNG)
+
+newAuthor
+![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/newAuthorPage.PNG)
