@@ -12,3 +12,4 @@ AthorListWithPagnitation
 
 newAuthor
 ![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/newAuthorPage.PNG)
+![](https://github.com/theintmemesoe/SCMBookshop/blob/master/wiki/newAuthorPage1.PNG)
